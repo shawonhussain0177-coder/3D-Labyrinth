@@ -1,0 +1,37 @@
+body{
+    margin:0;
+    background:black;
+    overflow:hidden;
+    font-family:Arial;
+    color:white;
+}
+
+#info{
+    position:absolute;
+    top:10px;
+    left:20px;
+}
+
+#container{
+    position:absolute;
+    width:1000px;
+    height:600px;
+    border:2px solid white;
+    perspective:700px;
+    overflow:hidden;
+    left:50%;
+    top:50%;
+    transform:translate(-50%, -50%);
+    background:#111;
+}
+
+#world{
+    position:absolute;
+    width:inherit;
+    height:inherit;
+    transform-style:preserve-3d;
+}
+
+.wall{
+    position:absolute;
+}
